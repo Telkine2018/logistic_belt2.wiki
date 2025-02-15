@@ -40,7 +40,7 @@ There is also a simple loader ![](https://cdn.discordapp.com/attachments/1340421
 
 # Sushi belt
 
-The mod contains also a new combinator ![](https://cdn.discordapp.com/attachments/1340421374396862594/1340427513536446647/sushi-item.png?ex=67b251e7&is=67b10067&hm=01e2cb323baba64328529c09637fdc02265e5463a19cbc9d485532012a50ad20&?ex=67b251e6&is=67b10066&hm=d10ced730cb983ec7ba08aa06bdeb0aed615fb3154a9308c7d19a452662193ed&) to create easily sushi belt .
+The mod contains also a new combinator ![](https://cdn.discordapp.com/attachments/1340421374396862594/1340427513536446647/sushi-item.png?ex=67b251e7&is=67b10067&hm=01e2cb323baba64328529c09637fdc02265e5463a19cbc9d485532012a50ad20&) to create easily sushi belt .
 
 To create a sushi belt:
 

@@ -41,5 +41,5 @@ To create a sushi belt:
 
 # An game with samples
 
- [A game with samples](https://drive.google.com/file/d/1hcaknX0neN3EN_OLeA51uIzg6zNx5bA4/view)
+ [Demonstration samples](https://drive.google.com/uc?export=download&id=11Lfdv_gHD0_2sTpzuIwN86B415pg12mp)
 

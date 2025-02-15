@@ -9,10 +9,16 @@ To use it:
 - put two chests (of any kind) on map
 - create a belt line between the two chests using transport belt, underground belt, splitter, linked belt 
 - put 2 logistic belt combinators at the beginning and at the end of the belt line with the correct orientation
+
 ![](https://drive.google.com/uc?export=download&id=1_-qvCBAbISf2uBzThhmkOqJNzIkTBCw1)
+
 - use the GUI to define the requested items in the ending chest
+
 ![](https://drive.google.com/uc?export=download&id=1EUEfFYxdRVEAC_or0nAZv29wNm0JOk5c)
+
 - use the GUI to define the provided items in the starting chest
+
+![](https://drive.google.com/uc?export=download&id=1P5SCgjMffbH4aPtZ9W9dTxnsntsZIKRP)
 
 if the count of items in the ending chest is lower than the requested items - the delivery count, items will be sent on the line by the start combinator (from the start chest).
 

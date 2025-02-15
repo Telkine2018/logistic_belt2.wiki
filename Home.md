@@ -53,9 +53,25 @@ To create a sushi belt:
 
 # Compatibility
 
-- tested with "Ultimate belt", "Factorissimo 3"
+- tested with 
 
-# An game with samples
+[AAI Containers & Warehouses](https://mods.factorio.com/mod/aai-containers)
 
- [Demonstration samples](https://drive.google.com/uc?export=download&id=11Lfdv_gHD0_2sTpzuIwN86B415pg12mp)
+[Demonstration samples](https://drive.google.com/uc?export=download&id=11Lfdv_gHD0_2sTpzuIwN86B415pg12mp)
+
+[Factorissimo 3](https://mods.factorio.com/mod/factorissimo-2-notnotmelon)
+
+[Iper Belt](https://mods.factorio.com/mod/iper-belt)
+
+[Memory Storage](https://mods.factorio.com/mod/deep-storage-unit)
+
+[Merging Chests](https://mods.factorio.com/mod/WideChests)
+
+[Ultimate Belts Space Age](https://mods.factorio.com/mod/UltimateBeltsSpaceAge)
+
+# A game with samples
+
+[A game with samples](https://drive.google.com/file/d/11Lfdv_gHD0_2sTpzuIwN86B415pg12mp/view?usp=sharing)
+
+
 

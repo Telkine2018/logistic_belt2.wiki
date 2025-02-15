@@ -10,7 +10,7 @@ To use it:
 - create a belt line between the two chests using transport belt, underground belt, splitter, linked belt 
 - put 2 logistic belt combinators at the beginning and at the end of the belt line with the correct orientation
 
-![](https://drive.google.com/uc?export=download&id=1_-qvCBAbISf2uBzThhmkOqJNzIkTBCw1)
+![](https://cdn.discordapp.com/attachments/1340421374396862594/1340423567380185170/simple_belt.png?ex=67b24e3a&is=67b0fcba&hm=572b0e79e0e1e0f2238a47af2e2acdb425f4ecd3a9f5cc47e939729e4c6f00ec&)
 
 - use the GUI to define the requested items in the ending chest
 

@@ -9,6 +9,7 @@ To use it:
 - put two chests (of any kind) on map
 - create a belt line between the two chests using transport belt, underground belt, splitter, linked belt 
 - put 2 logistic belt combinators at the beginning and at the end of the belt line with the correct orientation
+![](https://drive.google.com/uc?export=download&id=1_-qvCBAbISf2uBzThhmkOqJNzIkTBCw1)
 - use the GUI to define the requested items in the ending chest
 - use the GUI to define the provided items in the starting chest
 

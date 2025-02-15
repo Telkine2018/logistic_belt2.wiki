@@ -49,7 +49,7 @@ To create a sushi belt:
 - create a belt line connected to the sushi controller
 - in the GUI of the sushi controller, define the items to send on each lane of the belt line
 
-![](https://cdn.discordapp.com/attachments/1340421374396862594/1340427513234718720/router.png?ex=67b251e7&is=67b10067&hm=4f4657eb6a4f444f131600c2b0eaf5b4402a85f31a7226e651203c7220810cca&)
+![](https://cdn.discordapp.com/attachments/1340421374396862594/1340427513863868607/sushi.png?ex=67b251e7&is=67b10067&hm=33d9eca958a23774d968649f202c096ea3991741325d4403a92f33dac4019a5c&)
 
 # Compatibility
 

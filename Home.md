@@ -12,6 +12,8 @@ To use it:
 
 ![](https://github.com/Telkine2018/resources/blob/main/logitic_belt2/simple_belt.png?raw=true)
 
+(wires are used only for statistics computation, not for routing)
+
 - use the GUI to define the requested items in the ending chest
 
 ![](https://github.com/Telkine2018/resources/blob/main/logitic_belt2/provide-chest.png?raw=true)
@@ -22,7 +24,18 @@ To use it:
 
 if the count of items in the ending chest is lower than the requested items - the delivery count, items will be sent on the line by the start combinator (from the start chest).
 
-There can be any number of chest that provided or requested chest in the network. Intermediate chest with no requested and no provided items need no additional parameters to work. Request are automatically routed from provider chest to requester chest (if there is belt with logistic combinator between).
+There can be any number of chest that provided or requested chest in the network. Intermediate chest with no requested and no provided items need no additional parameters to work. Request are automatically routed from provider chest to requester chest (if there is belt between). 
+
+Routing is working with:
+
+* Normal / modded chest
+* Logistic chest
+* Linked chest
+* Infinity chest (for testing)
+* Space Platform hub
+* Landing Pad
+* Agricultural tower
+* Assembly machine (as provider)
 
 ![](https://github.com/Telkine2018/resources/blob/main/logitic_belt2/image1.png?raw=true)
 
@@ -71,6 +84,8 @@ To create a sushi belt:
 
 [Ultimate Belts Space Age](https://mods.factorio.com/mod/UltimateBeltsSpaceAge)
 
-# A game with samples
+Space platform in Space Age
 
-[A game with samples](https://drive.google.com/file/d/11Lfdv_gHD0_2sTpzuIwN86B415pg12mp/view?usp=sharing)
+Quality in Space Age
+
+Spoilage in Space Age (to speed up, an average value of spoilage is computed on input item and apply to output items)

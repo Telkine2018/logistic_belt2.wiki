@@ -74,7 +74,7 @@ To create a sushi belt:
 
 # Trouble
 
-It may happen that the changes of the direction of a belt is not properly detected. In this case, remove the a logistic combinator and put it back.
+It may happen that the changes of the direction of a belt is not properly detected. In this case, remove a logistic combinator on a lane and put it back.
 
 # Compatibility
 
@@ -90,7 +90,7 @@ It may happen that the changes of the direction of a belt is not properly detect
 
 [Merging Chests](https://mods.factorio.com/mod/WideChests)
 
-[Ultimate Belts Space Age](https://mods.factorio.com/mod/UltimateBeltsSpaceAge)aaa
+[Ultimate Belts Space Age](https://mods.factorio.com/mod/UltimateBeltsSpaceAge)
 
 Space platform in Space Age
 

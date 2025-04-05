@@ -24,7 +24,7 @@ To use it:
 
 if the count of items in the ending chest is lower than the requested items - the delivery count, items will be sent on the line by the start combinator (from the start chest).
 
-There can be any number of chest that provided or requested chest in the network. Intermediate chest with no requested and no provided items need no additional parameters to work. Request are automatically routed from provider chest to requester chest (if there is belt between). 
+There can be any number of chest that provided or requested chest in the network. Intermediate chest with no requested and no provided items need no additional parameters to work. Request are automatically routed from provider chest to requester chest (if there is belt between). A chest which is member of a logistic belt network is called a node.
 
 Routing is working with:
 
@@ -68,6 +68,14 @@ To create a sushi belt:
 
 ![](https://github.com/Telkine2018/resources/blob/main/logitic_belt2/sushi.png?raw=true)
 
+# Hotkeys
+
+- If you <shift> <right-click> on an assembly machine and then <shift> <left-click> on a node, you copy the ingredient of the current recipe in the requested items of the node.
+
+# Trouble
+
+It may happen that the changes of the direction of a belt is not properly detected. In this case, remove the a logistic combinator and put it back.
+
 # Compatibility
 
 - tested with 
@@ -82,7 +90,7 @@ To create a sushi belt:
 
 [Merging Chests](https://mods.factorio.com/mod/WideChests)
 
-[Ultimate Belts Space Age](https://mods.factorio.com/mod/UltimateBeltsSpaceAge)
+[Ultimate Belts Space Age](https://mods.factorio.com/mod/UltimateBeltsSpaceAge)aaa
 
 Space platform in Space Age
 

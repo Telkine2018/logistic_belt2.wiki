@@ -70,7 +70,7 @@ To create a sushi belt:
 
 # Hotkeys
 
-- If you <shift> <right-click> on an assembly machine and then <shift> <left-click> on a node, you copy the ingredient of the current recipe in the requested items of the node.
+- If you **shift right-click** on an assembly machine and then **shift left-click** on a node, you copy the ingredient of the current recipe in the requested items of the node.
 
 # Trouble
 

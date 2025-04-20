@@ -22,9 +22,19 @@ To use it:
 
 ![](https://github.com/Telkine2018/resources/blob/main/logitic_belt2/request-chest.png?raw=true)
 
-if the count of items in the ending chest is lower than the requested items - the delivery count, items will be sent on the line by the start combinator (from the start chest).
+if the count of items in the ending chest is lower than ( *requested items* - *delivery count* ), items will be sent on the line by the start combinator (from the start chest). The throughput for a request is limited to (2 * *delivery count*) / s to avoid that bottlenecks.
 
 There can be any number of chest that provided or requested chest in the network. Intermediate chest with no requested and no provided items need no additional parameters to work. Request are automatically routed from provider chest to requester chest (if there is belt between). A chest which is member of a logistic belt network is called a node.
+
+The *Read mode* allows requests to be build from circuit signals connected to the node. The red signal gives the *request count*, the green signals gives the *delivery count*. If the *delivery count* is not present, it is set to ( *request count* ) / 5. 
+
+* The read mode *Static* is the standard mode, the requests are defined in the setting panel. 
+* The read mode *Read once* is the config mode, the requests are read from the circuit signals when some constant combinators change its values.
+* read mode *Dynamic* . The requests are always read from the circuit signals 
+
+The *Read content* checkbox of a chest should be switched off if the the *read mode* is not *static* .
+
+For a router, the signals are read from the MASTER chest. It is set when a chest is edited and the *read mode* is changed. 
 
 Routing is working with:
 
